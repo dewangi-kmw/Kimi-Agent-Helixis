@@ -5,47 +5,8 @@ import SectionHeader from '../components/SectionHeader';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const layers = [
-  {
-    number: '01',
-    title: 'Physical & Control',
-    details: 'Hardware (Devices & Machines), Firmware (Embedded Control)',
-    description: 'Where data is generated and actions originate',
-    color: '#22d3ee',
-  },
-  {
-    number: '02',
-    title: 'Connectivity',
-    details: 'Gateway (Edge & Connectivity)',
-    description: 'Where data is captured, filtered, and transmitted',
-    color: '#06b6d4',
-  },
-  {
-    number: '03',
-    title: 'Orchestration',
-    details: 'Automation Engine',
-    description: 'Where workflows are triggered and actions are executed',
-    color: '#3b82f6',
-  },
-  {
-    number: '04',
-    title: 'Business System',
-    details: 'ERP',
-    description: 'Where transactions, processes, and records are managed',
-    color: '#6366f1',
-  },
-  {
-    number: '05',
-    title: 'Intelligence',
-    details: 'Analytics & Intelligence',
-    description: 'Where insights, predictions, and decisions are generated',
-    color: '#8b5cf6',
-  },
-];
-
 const IOTPlatformSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
-  const linesRef = useRef<SVGSVGElement>(null);
 
   useEffect(() => {
     if (!sectionRef.current) return;

@@ -1,7 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Quote } from 'lucide-react';
 import SectionHeader from '../components/SectionHeader';
 
 gsap.registerPlugin(ScrollTrigger);
