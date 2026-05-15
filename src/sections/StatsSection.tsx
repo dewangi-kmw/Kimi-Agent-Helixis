@@ -14,11 +14,11 @@ const stats = [
 ];
 
 const clientLogos = [
-  { name: 'SD', initial: 'SD' },
-  { name: 'Ambit Commission', initial: 'AC' },
-  { name: 'Vimal', initial: 'VM' },
-  { name: 'ANPL', initial: 'AN' },
-  { name: 'Jayshree Polymers', initial: 'JP' },
+  { src:"/public/images/partner-1.png" },
+  {src:"/public/images/partner-2.png" },
+  { src:"/public/images/partner-3.png" },
+  { src:"/public/images/partner-4.png" },
+  { src:"/public/images/partner-5.png" },
 ];
 
 const StatsSection: React.FC = () => {
@@ -94,11 +94,13 @@ const StatsSection: React.FC = () => {
             {clientLogos.map((logo, index) => (
               <div
                 key={index}
-                className="client-logo group flex items-center justify-center w-20 h-20 md:w-24 md:h-24 bg-helixis-bg-primary/50 border border-helixis-border rounded-xl transition-all duration-300 hover:border-helixis-accent/30 hover:bg-helixis-bg-primary"
+                className="client-logo group flex items-center justify-center w-20 h-20 md:w-24 md:h-24 bg-helixis-bg-primary border border-helixis-border rounded-xl transition-all duration-300 hover:border-helixis-accent/30"
               >
-                <span className="font-display text-xl md:text-2xl font-bold text-helixis-text-muted group-hover:text-helixis-text-secondary transition-colors duration-300">
+                {/* <span className="font-display text-xl md:text-2xl font-bold text-helixis-text-muted group-hover:text-helixis-text-secondary transition-colors duration-300">
                   {logo.initial}
-                </span>
+                </span> */}
+
+                <img src={logo?.src} alt="partner"/>
               </div>
             ))}
           </div>
